@@ -1,0 +1,11 @@
+ReBoot Green prototype image credits
+All downloaded images are stored locally in assets/ and used as illustrative product photos, not as proof of current stock.
+
+- assets/ram-ddr4.jpg — Andrey Matveev, https://unsplash.com/photos/a-pair-of-ram-modules-sitting-on-top-of-a-white-table-orDa1I8NN6g
+- assets/power-supply.jpg — Andrey Matveev, https://unsplash.com/photos/black-computer-power-supply-unit-with-cables-E2aPGg02QdI
+- assets/motherboard.jpg — Omar Sabra, https://unsplash.com/photos/a-close-up-of-a-computer-motherboard-jlimsQcQ12U
+- assets/desktop-pc.jpg — GAMERCOMP.RU, https://unsplash.com/photos/a-close-up-view-of-a-computer-tower-RU4lidbY5Ak
+- assets/keyboard-accessories.jpg — Chris J. Davis, https://unsplash.com/photos/a-close-up-of-a-computer-keyboard-on-a-desk-PT_9ux0j-x4
+- assets/computer-parts.jpg — Andrey Matveev, https://unsplash.com/photos/a-group-of-different-types-of-computer-parts-eSYHR2dBqSo
+
+Photos are provided under the Unsplash License: https://unsplash.com/license
