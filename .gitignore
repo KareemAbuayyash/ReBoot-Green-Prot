@@ -1,0 +1,10 @@
+.build/
+node_modules/
+deliverables/
+screenshots/
+video_frames/
+hook_video_source.html
+capture_scenes.mjs
+Hook_Voiceover_AR.txt
+ReBoot_Green_Hook_Video.mp4
+README.txt
